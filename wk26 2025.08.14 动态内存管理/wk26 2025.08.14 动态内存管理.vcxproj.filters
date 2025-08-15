@@ -21,5 +21,14 @@
     <ClCompile Include="calloc和realloc.c">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="常见错误.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="题目.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="柔性数组.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>

@@ -129,6 +129,9 @@
   <ItemGroup>
     <ClCompile Include="calloc和realloc.c" />
     <ClCompile Include="malloc和free.c" />
+    <ClCompile Include="常见错误.c" />
+    <ClCompile Include="柔性数组.c" />
+    <ClCompile Include="题目.c" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

@@ -55,7 +55,16 @@ int main()
 	}
 	free(p);
 	p = NULL;
+	//free(ptr); //双重释放导致运行崩溃
+	ptr = NULL;
 
 	return 0;
 }
 
+//也可以实现malloc的功能
+int main()
+{
+	int* p = (int*)realloc(NULL, sizeof(int));
+	free(p); p = NULL;
+	return 0;
+}
