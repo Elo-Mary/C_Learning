@@ -1,15 +1,7 @@
 #pragma once
 #include<stdio.h>
 #include<stdlib.h>
-
-//定义顺序表的结构
-
-//#define N 100
-//struct SeqList
-//{
-//	int arr[N];
-//	int size;
-//};
+#include<assert.h>
 
 typedef int SLDataType;
 typedef struct SeqList
@@ -19,10 +11,11 @@ typedef struct SeqList
 	int capacity;
 }SL;
 
-
 void SLInit(SL* ps);			//初始化
 void SLDestory(SL* ps);			//销毁
+void SLPrint(SL* ps);
 
+void SLCheckCapacity(SL* ps);
 
 void SLPushBack(SL* ps, SLDataType x);
 void SLPushFront(SL* ps, SLDataType x);
@@ -30,7 +23,7 @@ void SLPushFront(SL* ps, SLDataType x);
 void SLPopBack(SL* ps);
 void SLPopFront(SL* ps);
 
-
-
-
+void SLInsert(SL* ps, int pos, SLDataType x);
+void SLErase(SL* ps, int pos);
+int SLFind(SL* ps, SLDataType x);
 
