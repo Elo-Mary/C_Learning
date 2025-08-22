@@ -76,32 +76,35 @@ void SLPopFront(SL* ps)
 	--ps->size;
 }
 
-void SLInsert(SL* ps, int pos, SLDataType x)
+void SLInsert(SL* ps, const int pos, SLDataType x)
 {
 	assert(ps != NULL);
-	assert(pos < ps->size);
+	assert(pos >= 0 && pos <= ps->size);
 	SLCheckCapacity(ps);
-
+	for (int i = ps->size; i > pos; --i) {
+		ps->arr[i] = ps->arr[i - 1];
+	}
+	ps->arr[pos] = x;
+	++ps->size;
 }
 
-void SLErase(SL* ps, int pos)
+void SLErase(SL* ps, const int pos)
 {
+	assert(ps != NULL);
+	assert(pos >= 0 && pos < ps->size);
+	for (int i = pos; i < ps->size - 1; ++i) {
+		ps->arr[i] = ps->arr[i + 1];
+	}
+	--ps->size;
 }
 
 int SLFind(SL* ps, SLDataType x)
 {
-	return 0;
+	assert(ps != NULL);
+	for (int i = 0; i < ps->size; ++i) {
+		if (ps->arr[i] == x)
+			return i;
+	}
+	return -1;
 }
-
-
-
-
-
-
-
-
-
-
-
-
 

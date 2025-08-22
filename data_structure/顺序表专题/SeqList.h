@@ -23,7 +23,7 @@ void SLPushFront(SL* ps, SLDataType x);
 void SLPopBack(SL* ps);
 void SLPopFront(SL* ps);
 
-void SLInsert(SL* ps, int pos, SLDataType x);
-void SLErase(SL* ps, int pos);
+void SLInsert(SL* ps, const int pos, SLDataType x);
+void SLErase(SL* ps, const int pos);
 int SLFind(SL* ps, SLDataType x);
 
