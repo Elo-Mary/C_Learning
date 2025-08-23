@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "D:\\giteeProject\\c_-learning\\data_structure\\\u987A\u5E8F\u8868\u4E13\u9898\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{92547584-AEEF-4252-8CD8-720D7089D5AF}|\u987A\u5E8F\u8868\u4E13\u9898.vcxproj|D:\\giteeProject\\c_-learning\\data_structure\\\u987A\u5E8F\u8868\u4E13\u9898\\test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{92547584-AEEF-4252-8CD8-720D7089D5AF}|\u987A\u5E8F\u8868\u4E13\u9898.vcxproj|solutionrelative:test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{92547584-AEEF-4252-8CD8-720D7089D5AF}|\u987A\u5E8F\u8868\u4E13\u9898.vcxproj|D:\\giteeProject\\c_-learning\\data_structure\\\u987A\u5E8F\u8868\u4E13\u9898\\SeqList.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{92547584-AEEF-4252-8CD8-720D7089D5AF}|\u987A\u5E8F\u8868\u4E13\u9898.vcxproj|solutionrelative:SeqList.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{92547584-AEEF-4252-8CD8-720D7089D5AF}|\u987A\u5E8F\u8868\u4E13\u9898.vcxproj|D:\\giteeProject\\c_-learning\\data_structure\\\u987A\u5E8F\u8868\u4E13\u9898\\SeqList.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{92547584-AEEF-4252-8CD8-720D7089D5AF}|\u987A\u5E8F\u8868\u4E13\u9898.vcxproj|solutionrelative:SeqList.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92547584-AEEF-4252-8CD8-720D7089D5AF}|\u987A\u5E8F\u8868\u4E13\u9898.vcxproj|D:\\giteeProject\\c_-learning\\data_structure\\\u987A\u5E8F\u8868\u4E13\u9898\\test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{92547584-AEEF-4252-8CD8-720D7089D5AF}|\u987A\u5E8F\u8868\u4E13\u9898.vcxproj|solutionrelative:test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{92547584-AEEF-4252-8CD8-720D7089D5AF}|\u987A\u5E8F\u8868\u4E13\u9898.vcxproj|D:\\giteeProject\\c_-learning\\data_structure\\\u987A\u5E8F\u8868\u4E13\u9898\\\u987A\u5E8F\u8868.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -26,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
@@ -42,39 +42,39 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "SeqList.h",
               "DocumentMoniker": "D:\\giteeProject\\c_-learning\\data_structure\\\u987A\u5E8F\u8868\u4E13\u9898\\SeqList.h",
               "RelativeDocumentMoniker": "SeqList.h",
               "ToolTip": "D:\\giteeProject\\c_-learning\\data_structure\\\u987A\u5E8F\u8868\u4E13\u9898\\SeqList.h",
               "RelativeToolTip": "SeqList.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAbAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2025-08-20T13:43:24.352Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "SeqList.c",
               "DocumentMoniker": "D:\\giteeProject\\c_-learning\\data_structure\\\u987A\u5E8F\u8868\u4E13\u9898\\SeqList.c",
               "RelativeDocumentMoniker": "SeqList.c",
               "ToolTip": "D:\\giteeProject\\c_-learning\\data_structure\\\u987A\u5E8F\u8868\u4E13\u9898\\SeqList.c",
               "RelativeToolTip": "SeqList.c",
-              "ViewState": "AgIAAEgAAAAAAAAAAAAAAG4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAUwG4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
               "WhenOpened": "2025-08-20T13:44:01.324Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "test.c",
               "DocumentMoniker": "D:\\giteeProject\\c_-learning\\data_structure\\\u987A\u5E8F\u8868\u4E13\u9898\\test.c",
               "RelativeDocumentMoniker": "test.c",
-              "ToolTip": "D:\\giteeProject\\c_-learning\\data_structure\\\u987A\u5E8F\u8868\u4E13\u9898\\test.c*",
-              "RelativeToolTip": "test.c*",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAACoAAAAdAAAAAAAAAA==",
+              "ToolTip": "D:\\giteeProject\\c_-learning\\data_structure\\\u987A\u5E8F\u8868\u4E13\u9898\\test.c",
+              "RelativeToolTip": "test.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
               "WhenOpened": "2025-08-20T13:44:44.951Z",
               "EditorCaption": ""

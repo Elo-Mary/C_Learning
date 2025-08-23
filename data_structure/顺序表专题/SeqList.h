@@ -11,8 +11,8 @@ typedef struct SeqList
 	int capacity;
 }SL;
 
-void SLInit(SL* ps);			//³õÊ¼»¯
-void SLDestory(SL* ps);			//Ïú»Ù
+void SLInit(SL* ps);
+void SLDestory(SL* ps);
 void SLPrint(SL* ps);
 
 void SLCheckCapacity(SL* ps);

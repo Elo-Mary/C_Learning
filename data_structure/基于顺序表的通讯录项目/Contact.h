@@ -1,6 +1,4 @@
 #pragma once
-#include<stdio.h>
-#include<stdlib.h>
 
 #define NAME_MAX 20
 #define GENDER_MAX 10
@@ -16,13 +14,14 @@ typedef struct personInfo
 	char addr[ADDR_MAX];
 }peoInfo;
 
+struct SeqList;
+typedef struct SeqList Contact;
 
-
-
-
-
-
-
-
-
+void ContactInit(Contact* con);
+void ContactDestroy(Contact* con);
+void ContactAdd(Contact* con);
+void ContactDel(Contact* con);
+void ContactModify(Contact* con);
+void ContactFind(Contact* con);
+void ContactShow(Contact* con);
 
