@@ -10,15 +10,58 @@ void SLTPrint(SLTNode* phead)
 	printf("NULL\n");
 }
 
-void SLTPushBack(SLTNode* phead, SLTDataType x)
+SLTNode* SLTBuyNode(SLTDataType x)
 {
-	SLTNode* ptail = phead;
+	SLTNode* newnode = (SLTNode*)malloc(sizeof(SLTNode));
+	if (newnode == NULL) {
+		perror("malloc fail!");
+		exit(1);
+	}
+	newnode->data = x;
+	newnode->next = NULL;
+	return newnode;
+}
+
+void SLTPushBack(SLTNode** pphead, SLTDataType x)
+{
+	assert(pphead != NULL);
+	SLTNode* newnode = SLTBuyNode(x);
+	if (*pphead == NULL) {
+		*pphead = newnode;
+		return;
+	}
+	SLTNode* ptail = *pphead;
 	while (ptail->next != NULL)
 		ptail = ptail->next;
-	// TODO
+	ptail->next = newnode;
 }
 
-void SLTPushFront(SLTNode* phead, SLTDataType x)
+void SLTPushFront(SLTNode** pphead, SLTDataType x)
+{
+	assert(pphead != NULL);
+	SLTNode* newnode = SLTBuyNode(x);
+	newnode->next = *pphead;
+	*pphead = newnode;
+}
+
+void SLTPopBack(SLTNode** pphead)
+{
+	assert(pphead != NULL);
+	assert(*pphead != NULL);
+	SLTNode* pcur = *pphead;
+	if (pcur->next == NULL) {
+		free(*pphead);
+		*pphead = NULL;
+		return;
+	}
+	while (pcur->next->next != NULL)
+		pcur = pcur->next;
+	free(pcur->next);
+	(*pcur).next = NULL;
+}
+
+void SLTPopFront(SLTNode** pphead)
 {
 
 }
+

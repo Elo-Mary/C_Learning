@@ -11,9 +11,10 @@ typedef struct SListNode {
 
 void SLTPrint(SLTNode* phead);
 
-void SLTPushBack(SLTNode* phead, SLTDataType x);
-void SLTPushFront(SLTNode* phead, SLTDataType x);
+void SLTPushBack(SLTNode** pphead, SLTDataType x);
+void SLTPushFront(SLTNode** pphead, SLTDataType x);
 
-
+void SLTPopBack(SLTNode** pphead);
+void SLTPopFront(SLTNode** pphead);
 
 
