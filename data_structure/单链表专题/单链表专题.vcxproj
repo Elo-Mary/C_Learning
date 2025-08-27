@@ -132,6 +132,7 @@
   <ItemGroup>
     <ClCompile Include="SList.c" />
     <ClCompile Include="test.c" />
+    <ClCompile Include="算法练习题.c" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
