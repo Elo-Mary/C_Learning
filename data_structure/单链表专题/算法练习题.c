@@ -99,3 +99,107 @@ struct ListNode* reverseList(struct ListNode* head) {
 }
 
 
+
+
+//链表的中间节点：https://leetcode.cn/problems/middle-of-the-linked-list
+struct ListNode* middleNode(struct ListNode* head) {
+	int cnt = 0;
+	struct ListNode* pcur = head;
+	while (pcur) {
+		pcur = pcur->next;
+		cnt++;
+	}
+	int mid = cnt / 2;
+	struct ListNode* ans = head;
+	while (mid--) {
+		ans = ans->next;
+	}
+	return ans;
+}
+// 快慢指针
+//一个指针走两步，另一个指针走一步
+struct ListNode* middleNode(struct ListNode* head) {
+	struct ListNode* slow = head;
+	struct ListNode* fast = head;
+	while (fast && fast->next) {
+		slow = slow->next;
+		fast = fast->next->next;
+	}
+	return slow;
+}
+
+
+
+//合并两个有序链表：https://leetcode.cn/problems/merge-two-sorted-lists
+struct ListNode* mergeTwoLists(struct ListNode* list1, struct ListNode* list2) {
+	if (list1 == NULL && list2 == NULL)
+		return NULL;
+	if (list1 == NULL)
+		return list2;
+	if (list2 == NULL)
+		return list1;
+	struct ListNode* p1 = list1;
+	struct ListNode* p2 = list2;
+	struct ListNode* ph = NULL;
+	if ((*p1).val < (*p2).val) {
+		ph = p1;
+		p1 = p1->next;
+	}
+	else {
+		ph = p2;
+		p2 = p2->next;
+	}
+	struct ListNode* ans = ph;
+	while (p1 != NULL && p2 != NULL) {
+		if ((*p1).val < (*p2).val) {
+			(*ph).next = p1;
+			p1 = p1->next;
+		}
+		else {
+			(*ph).next = p2;
+			p2 = p2->next;
+		}
+		ph = ph->next;
+	}
+	while (p1) {
+		(*ph).next = p1;
+		p1 = p1->next;
+		ph = ph->next;
+	}
+	while (p2) {
+		(*ph).next = p2;
+		p2 = p2->next;
+		ph = ph->next;
+	}
+	return ans;
+}
+
+
+
+
+
+//环形链表的约瑟夫问题: https://www.nowcoder.com/practice/41c399fdb6004b31a6cbb047c641ed8a
+#include <stdlib.h>
+typedef struct ListNode ListNode;
+ListNode* create(int n) {
+	ListNode* phead = (ListNode*)malloc(sizeof(ListNode));
+	ListNode* ret = phead;
+	for (int i = 1; i <= n; i++) {
+		ListNode* newNode = (ListNode*)malloc(sizeof(ListNode));
+		newNode->val = i;
+		phead->next = newNode;
+		phead = phead->next;
+	}
+	phead->next = ret->next;
+	return phead;
+}
+int ysf(int n, int m) {
+	ListNode* prev = create(n);
+	ListNode* pcur = prev->next;
+	int cnt = 1;
+	while (pcur != pcur->next) {
+		//TODO
+	}
+}
+
+
