@@ -181,25 +181,41 @@ struct ListNode* mergeTwoLists(struct ListNode* list1, struct ListNode* list2) {
 //环形链表的约瑟夫问题: https://www.nowcoder.com/practice/41c399fdb6004b31a6cbb047c641ed8a
 #include <stdlib.h>
 typedef struct ListNode ListNode;
+ListNode* buyNode(int x) {
+	ListNode* newNode = (ListNode*)malloc(sizeof(ListNode));
+	newNode->val = x;
+	newNode->next = NULL;
+	return newNode;
+}
 ListNode* create(int n) {
-	ListNode* phead = (ListNode*)malloc(sizeof(ListNode));
-	ListNode* ret = phead;
-	for (int i = 1; i <= n; i++) {
-		ListNode* newNode = (ListNode*)malloc(sizeof(ListNode));
-		newNode->val = i;
-		phead->next = newNode;
-		phead = phead->next;
+	ListNode* phead = buyNode(1);
+	ListNode* ptail = phead;
+	for (int i = 2; i <= n; i++) {
+		ptail->next = buyNode(i);
+		ptail = ptail->next;
 	}
-	phead->next = ret->next;
-	return phead;
+	ptail->next = phead;
+	return ptail;
+}
+void popBack(ListNode** pp) {
+	ListNode* tmp = (*pp)->next;
+	(*pp)->next = (*pp)->next->next;
+	free(tmp);
 }
 int ysf(int n, int m) {
-	ListNode* prev = create(n);
-	ListNode* pcur = prev->next;
-	int cnt = 1;
-	while (pcur != pcur->next) {
-		//TODO
+	ListNode* after = create(n);
+	int cnt = 0;
+	while (after != after->next) {
+		int i = m - 1;
+		while (i--) {
+			after = after->next;
+		}
+		if (after == after->next)break;
+		popBack(&after);
 	}
+	return after->val;
 }
 
 
+//https://leetcode.cn/problems/partition-list-lcci/
+//TODO
