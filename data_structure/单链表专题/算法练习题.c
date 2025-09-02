@@ -218,4 +218,44 @@ int ysf(int n, int m) {
 
 
 //https://leetcode.cn/problems/partition-list-lcci/
-//TODO
+typedef struct ListNode ListNode;
+void popBack(ListNode** p) {
+	ListNode* tmp = (*p)->next;
+	(*p)->next = tmp->next;
+	free(tmp);
+}
+void pushFront(ListNode** head, int x) {
+	ListNode* newNode = (ListNode*)malloc(sizeof(ListNode));
+	newNode->val = x;
+	newNode->next = *head;
+	*head = newNode;
+}
+struct ListNode* partition(struct ListNode* head, int x) {
+	if (head == NULL)
+		return head;
+	if (head->next == NULL)
+		return head;
+	int isOK = 0;
+	ListNode* psta = head;
+	if (head->val >= x)
+		isOK = 1;
+	while (psta && !isOK) {
+		if (psta->next && psta->next->val >= x) {
+			isOK = 1;
+			break;
+		}
+		psta = psta->next;
+	}
+	if (!isOK)
+		return head;
+	ListNode* pcur = psta;
+	while (pcur) {
+		while (pcur->next && pcur->next->val < x) {
+			pushFront(&head, pcur->next->val);
+			popBack(&pcur);
+		}
+		pcur = pcur->next;
+	}
+	return head;
+}
+
