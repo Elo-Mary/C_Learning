@@ -7,6 +7,18 @@ void ListTest01()
 	LTPushBack(plist, 1);
 	LTPushBack(plist, 2);
 	LTPushBack(plist, 3);
+	LTPushBack(plist, 1);
+	LTPushBack(plist, 2);
+	LTPushBack(plist, 3);
+	LTPushBack(plist, 1);
+	LTPushBack(plist, 2);
+	LTPushBack(plist, 3);
+	LTPushBack(plist, 1);
+	LTPushBack(plist, 2);
+	LTPushBack(plist, 3);
+	LTPushBack(plist, 1);
+	LTPushBack(plist, 2);
+	LTPushBack(plist, 3);
 	LTPrint(plist);
 
 	LTPushFront(plist, 4);
@@ -42,7 +54,7 @@ void ListTest02()
 
 int main()
 {
-	//ListTest01();
+	ListTest01();
 	ListTest02();
 	return 0;
 }
