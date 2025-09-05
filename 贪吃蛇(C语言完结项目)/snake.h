@@ -1,10 +1,18 @@
-#pragma once
 #define _CRT_SECURE_NO_WARNINGS 1
+#pragma once
+
 #include<stdio.h>
 #include<stdlib.h>
 #include<Windows.h>
 #include<stdbool.h>
 #include<locale.h>
+#include<time.h>
+
+#define POS_X 24
+#define POS_Y 5
+#define WALL L'¡õ'
+#define BODY L'¡ñ'
+#define FOOD L'¡ï'
 
 enum DIRETION
 {
@@ -43,5 +51,9 @@ typedef struct Snake
 void GameStart(pSnake ps);
 void WelcomeToGame();
 void CreateMap();
+void InitSnake(pSnake ps);
+void CreateFood(pSnake ps);
+
+void GameRun(pSnake ps);
 
 

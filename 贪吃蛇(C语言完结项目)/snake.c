@@ -26,21 +26,93 @@ void WelcomeToGame()
 
 void CreateMap()
 {
-	for (int i = 0; i < 29; i++){
-		wprintf(L"%lc", L'□');
+	for (int i = 0; i < 29; i++) {
+		wprintf(L"%lc", WALL);
 	}
 	SetPos(0, 26);
 	for (int i = 0; i < 29; i++) {
-		wprintf(L"%lc", L'□');
+		wprintf(L"%lc", WALL);
 	}
 	for (int i = 1; i <= 25; i++) {
 		SetPos(0, i);
-		wprintf(L"%lc", L'□');
+		wprintf(L"%lc", WALL);
 	}
 	for (int i = 1; i <= 25; i++) {
 		SetPos(56, i);
-		wprintf(L"%lc", L'□');
+		wprintf(L"%lc", WALL);
 	}
+}
+
+void InitSnake(pSnake ps)
+{
+	pSnakeNode cur = NULL;
+	for (int i = 0; i < 5; i++)
+	{
+		cur = (pSnakeNode*)malloc(sizeof(pSnakeNode));
+		if (cur == NULL) {
+			perror("InitSnake()::malloc()");
+			exit(1);
+		}
+		cur->next = NULL;
+		cur->x = POS_X + 2 * i;
+		cur->y = POS_Y;
+
+		if (ps->_pSnake == NULL) {
+			ps->_pSnake = cur;
+		}
+		else {
+			cur->next = ps->_pSnake;
+			ps->_pSnake = cur;
+		}
+	}
+
+	cur = ps->_pSnake;
+	while (cur)
+	{
+		SetPos(cur->x, cur->y);
+		wprintf(L"%lc", BODY);
+		cur = cur->next;
+	}
+
+	ps->_dir = RIGHT;
+	ps->_score = 0;
+	ps->_food_weight = 10;
+	ps->_sleep_time = 200;
+	ps->_status = OK;
+}
+
+void CreateFood(pSnake ps)
+{
+	int x = 0, y = 0;
+again:
+	do {
+		x = rand() % 53 + 2;
+		y = rand() % 25 + 1;
+	} while (x % 2 != 0);
+
+	pSnakeNode cur = ps->_pSnake;
+	while (cur)
+	{
+		if (x == cur->x && y == cur->y)
+		{
+			goto again;
+		}
+		cur = cur->next;
+	}
+
+	pSnakeNode pFood = (pSnakeNode)malloc(sizeof(SnakeNode));
+	if (pFood == NULL) {
+		perror("CreateFood()::malloc()");
+		exit(1);
+	}
+	pFood->x = x;
+	pFood->y = y;
+	pFood->next = NULL;
+
+	SetPos(x, y);
+	wprintf(L"%lc", FOOD);
+
+	ps->_pFood = pFood;
 }
 
 void GameStart(pSnake ps)
@@ -55,6 +127,30 @@ void GameStart(pSnake ps)
 
 	WelcomeToGame();
 	CreateMap();
+	InitSnake(ps);
+	CreateFood(ps);
 }
 
 
+
+void PrintHelpInfo() 
+{
+	SetPos(62, 12);
+	wprintf(L"%ls", L"不能穿墙，不能咬到自己");
+	SetPos(62, 13);
+	wprintf(L"%ls", L"用↑ ↓ → ← 来控制蛇的移动");
+	SetPos(62, 14);
+	wprintf(L"%ls", L"按F3加速，F4减速");
+	SetPos(62, 15);
+	wprintf(L"%ls", L"ESC：退出游戏   Space：暂停游戏");
+
+	SetPos(62, 17);
+	wprintf(L"%ls", L"博客：");
+	SetPos(62, 18);
+	wprintf(L"%ls", L"https://blog.csdn.net/2401_87290252");
+}
+
+void GameRun(pSnake ps)
+{
+	PrintHelpInfo();
+}
