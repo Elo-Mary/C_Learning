@@ -1,3 +1,2 @@
-﻿  snake.c
-D:\giteeProject\c_-learning\贪吃蛇(C语言完结项目)\snake.c(51,7): warning C4047: “=”:“pSnakeNode”与“pSnakeNode *”的间接级别不同
+﻿  test.c
   贪吃蛇(C语言完结项目).vcxproj -> D:\giteeProject\c_-learning\贪吃蛇(C语言完结项目)\x64\Debug\贪吃蛇(C语言完结项目).exe

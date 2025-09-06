@@ -4,10 +4,20 @@
 
 void test()
 {
-	Snake snake = { 0 };
-	GameStart(&snake);
-	GameRun(&snake);
-	//GameEnd();
+	char ch = 0;
+	do
+	{
+		system("cls");
+		Snake snake = { 0 };
+		GameStart(&snake);
+		GameRun(&snake);
+		GameEnd(&snake);
+		SetPos(20, 15);
+		wprintf(L"再来一局吗？(Y/N): ");
+		ch = getchar();
+		while (getchar() != '\n');
+	} while (ch == 'Y' || ch == 'y');
+	SetPos(0, 26);
 }
 
 int main()
@@ -15,7 +25,6 @@ int main()
 	setlocale(LC_ALL, "");
 	srand((unsigned int)time(NULL));
 	test();
-
-	getchar();
 	return 0;
 }
+

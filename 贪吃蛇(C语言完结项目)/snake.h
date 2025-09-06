@@ -14,6 +14,8 @@
 #define BODY L'бё'
 #define FOOD L'бя'
 
+#define KEY_PRESS(vk) ((GetAsyncKeyState(vk)&1)?1:0)
+
 enum DIRETION
 {
 	UP = 1,
@@ -48,6 +50,8 @@ typedef struct Snake
 	int _sleep_time;
 }Snake, * pSnake;
 
+void SetPos(short x, short y);
+
 void GameStart(pSnake ps);
 void WelcomeToGame();
 void CreateMap();
@@ -55,5 +59,12 @@ void InitSnake(pSnake ps);
 void CreateFood(pSnake ps);
 
 void GameRun(pSnake ps);
+void SnakeMove(pSnake ps);
+bool NextIsFood(pSnakeNode next, pSnake snake);
+void EatFood(pSnakeNode pn, pSnake ps);
+void NoFood(pSnakeNode pn, pSnake ps);
+void KillByWall(pSnake ps);
+void KillBySelf(pSnake ps);
 
+void GameEnd(pSnake ps);
 
