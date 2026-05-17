@@ -1,18 +1,104 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
+# ========================
+# Windows 系统文件
+# ========================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+*.lnk
+
+# ========================
+# Visual Studio 2022
+# ========================
+## User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Build results
 [Bb]in/
+[Oo]bj/
+[Rr]elease/
+[Dd]ebug/
+x64/
+x86/
+ipch/
+*.ilk
+*.meta
+*.pdb
+*.idb
+*.ipdb
+*.iobj
+*.ipch
+*.aps
+*.ncb
+*.sdf
+*.opensdf
+*.cachefile
+*.VC.db
+*.VC.VC.opendb
+*.log
 
-# Other files and folders
-.settings/
+## Visual Studio profiler
+*.psess
+*.vsp
+*.vspx
+*.sap
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
+## Visual Studio Code
+.vscode/
+.vscode-test/
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# ========================
+# C/C++ 常见临时文件
+# ========================
+*.exe
+*.dll
+*.so
+*.lib
+*.a
+*.obj
+*.o
+*.out
+*.pch
+*.pyo
+*.pyc
+
+# ========================
+# CMake 构建文件
+# ========================
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+_build/
+Debug/
+Release/
+
+# ========================
+# 其他常用临时文件
+# ========================
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# ========================
+# 多项目仓库
+# 忽略各项目下的编译输出目录
+# ========================
+**/bin/
+**/obj/
+**/Debug/
+**/Release/
+**/x64/
+**/x86/
